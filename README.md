@@ -59,4 +59,4 @@ Architecting and developing a large-scale AI web application designed for compre
 
 * **Endurance & Discipline:** I am a **professional triathlete**. The endurance, strategic pacing, and consistency required in racing directly influence how I approach complex, long-term engineering problems.
 * **Global Perspective:** Currently preparing for a third-year semester exchange program in **China** to broaden my international experience and technological outlook.
-* **Languages:** Actively advancing my English proficiency (currently **B2 level**).
+* **Languages:** English (C1, IELTS).
